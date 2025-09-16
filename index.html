@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pusat Pelayanan Satya Gatra - Kecamatan Cisalak</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- SwiperJS untuk slider -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+</head>
+<body class="font-sans bg-gray-50 text-gray-800">
+
+  <!-- Header -->
+  <header class="bg-green-700 text-white shadow-md sticky top-0 z-50">
+    <div class="container mx-auto flex justify-between items-center py-4 px-6">
+      <h1 class="text-lg font-bold">Satya Gatra Cisalak</h1>
+      <nav class="space-x-6 hidden md:block">
+        <a href="#beranda" class="hover:text-yellow-300">Beranda</a>
+        <a href="#profil" class="hover:text-yellow-300">Profil</a>
+        <a href="#layanan" class="hover:text-yellow-300">Layanan</a>
+        <a href="#berita" class="hover:text-yellow-300">Berita</a>
+        <a href="#galeri" class="hover:text-yellow-300">Galeri</a>
+        <a href="#kontak" class="hover:text-yellow-300">Kontak</a>
+      </nav>
+      <a href="#kontak" class="bg-yellow-400 text-green-900 px-4 py-2 rounded-lg font-semibold hover:bg-yellow-300">Hubungi Kami</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="beranda" class="bg-cover bg-center h-[80vh]" style="background-image: url('https://source.unsplash.com/1600x900/?government,office');">
+    <div class="bg-black bg-opacity-50 h-full flex items-center justify-center text-center">
+      <div class="text-white px-4">
+        <h2 class="text-4xl md:text-5xl font-bold mb-4">Pusat Pelayanan Satya Gatra</h2>
+        <p class="text-lg md:text-xl mb-6">Melayani dengan sepenuh hati, transparan, dan cepat untuk masyarakat Cisalak</p>
+        <a href="#layanan" class="bg-yellow-400 text-green-900 px-6 py-3 rounded-lg font-bold hover:bg-yellow-300">Lihat Layanan</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Profil -->
+  <section id="profil" class="py-16 container mx-auto px-6">
+    <h3 class="text-3xl font-bold text-center mb-6">Profil Singkat</h3>
+    <p class="text-center max-w-3xl mx-auto text-gray-600">
+      Pusat Pelayanan Satya Gatra Kecamatan Cisalak merupakan pusat pelayanan terpadu yang memberikan kemudahan bagi masyarakat dalam mengakses informasi, pelayanan administrasi, serta program-program pembangunan di wilayah Kecamatan Cisalak.
+    </p>
+  </section>
+
+  <!-- Layanan -->
+  <section id="layanan" class="bg-green-50 py-16">
+    <div class="container mx-auto px-6">
+      <h3 class="text-3xl font-bold text-center mb-10">Layanan Utama</h3>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white p-6 rounded-lg shadow-md text-center">📝 Administrasi Kependudukan</div>
+        <div class="bg-white p-6 rounded-lg shadow-md text-center">💼 Perizinan Usaha & UMKM</div>
+        <div class="bg-white p-6 rounded-lg shadow-md text-center">👨‍👩‍👧‍👦 Program Keluarga</div>
+        <div class="bg-white p-6 rounded-lg shadow-md text-center">🎓 Pendidikan & Informasi</div>
+        <div class="bg-white p-6 rounded-lg shadow-md text-center">🏥 Kesehatan & KB</div>
+        <div class="bg-white p-6 rounded-lg shadow-md text-center">📊 Data Kecamatan</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Berita -->
+  <section id="berita" class="py-16 container mx-auto px-6">
+    <h3 class="text-3xl font-bold text-center mb-10">Berita & Informasi Terkini</h3>
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide bg-white p-6 rounded-lg shadow-md">
+          <h4 class="font-bold mb-2">📢 Sosialisasi Program KB</h4>
+          <p>Kegiatan sosialisasi KB di Desa Darmaga sukses dilaksanakan.</p>
+        </div>
+        <div class="swiper-slide bg-white p-6 rounded-lg shadow-md">
+          <h4 class="font-bold mb-2">🏛️ Musyawarah Kecamatan</h4>
+          <p>Evaluasi pembangunan bulan September bersama perangkat desa.</p>
+        </div>
+        <div class="swiper-slide bg-white p-6 rounded-lg shadow-md">
+          <h4 class="font-bold mb-2">🎉 Lomba HUT RI</h4>
+          <p>Masyarakat Cisalak antusias meriahkan HUT RI ke-80.</p>
+        </div>
+      </div>
+      <div class="swiper-pagination mt-4"></div>
+    </div>
+  </section>
+
+  <!-- Galeri -->
+  <section id="galeri" class="bg-green-50 py-16">
+    <div class="container mx-auto px-6">
+      <h3 class="text-3xl font-bold text-center mb-10">Galeri Kegiatan</h3>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <img src="https://source.unsplash.com/400x300/?community,event" class="rounded-lg shadow-md" alt="Foto 1">
+        <img src="https://source.unsplash.com/400x300/?meeting,people" class="rounded-lg shadow-md" alt="Foto 2">
+        <img src="https://source.unsplash.com/400x300/?education,school" class="rounded-lg shadow-md" alt="Foto 3">
+        <img src="https://source.unsplash.com/400x300/?health,clinic" class="rounded-lg shadow-md" alt="Foto 4">
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontak -->
+  <section id="kontak" class="py-16 container mx-auto px-6">
+    <h3 class="text-3xl font-bold text-center mb-6">Kontak Kami</h3>
+    <div class="text-center">
+      <p class="mb-2">📍 Alamat: Kantor Kecamatan Cisalak, Kabupaten Subang, Jawa Barat</p>
+      <p class="mb-2">📞 Telepon/WhatsApp: 08xxxx</p>
+      <p class="mb-2">✉️ Email: satyagatra.cisalak@example.com</p>
+      <iframe class="mt-6 w-full h-64 rounded-lg shadow-md" src="https://maps.google.com/maps?q=Kecamatan%20Cisalak%20Subang&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-green-700 text-white py-6 text-center">
+    <p>&copy; 2025 Satya Gatra Kecamatan Cisalak. Melayani Sepenuh Hati.</p>
+  </footer>
+
+  <!-- SwiperJS Init -->
+  <script>
+    var swiper = new Swiper(".mySwiper", {
+      slidesPerView: 1,
+      spaceBetween: 20,
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+      breakpoints: {
+        768: {
+          slidesPerView: 2,
+        },
+        1024: {
+          slidesPerView: 3,
+        },
+      },
+    });
+  </script>
+</body>
+</html>
